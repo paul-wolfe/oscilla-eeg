@@ -1,0 +1,74 @@
+OSCILLA EEG: QUICK START FOR RESEARCH ASSISTANTS
+================================================
+
+INSTALL (once per computer)
+  Unzip the setup zip (right-click, Extract All).
+  Double-click Install.bat.
+  If Windows says "Windows protected your PC": click More info, then Run anyway.
+  If Windows Firewall asks about network access: click Allow.
+  An "Oscilla EEG" icon appears on the desktop.
+
+PRACTICE FIRST
+  Choose "Demo headband (practice)" in the headband list and press Connect.
+  It behaves like a real headband, so you can rehearse the whole session.
+  One sensor (TP10) cycles through bad signal on purpose so you can see what
+  Poor and No signal look like.
+
+BEFORE EACH SESSION
+  Charge the headband.
+  Close the Muse phone app. The headband can only connect to one device.
+  Make sure Bluetooth is on.
+
+CONNECT
+  Turn the headband on (lights blinking).
+  Open Oscilla EEG. It scans automatically. Press Scan to search again.
+  Pick your headband from the list and press Connect (up to 20 seconds).
+  A window asks which channels to show. The four EEG channels are ticked.
+  Press "Show selected". All channels are recorded no matter what you tick.
+  The headband battery level shows at the top right (amber below 30%, red below 15%).
+  It appears a few seconds after connecting. Charge the headband if it is red.
+
+CHECK THE FIT
+  Put the headband on the participant and wait about 10 seconds.
+  The four boxes at the top should turn green:
+    Good       ready to record
+    Fair       usable; check the fit, ask them to relax the face and jaw
+    Poor       adjust the headband, move hair away from the sensor
+    No signal  the sensor is not touching the skin
+  Hover the mouse over a box for details.
+  Ask the participant to blink: you should see large bumps on AF7 and AF8.
+
+RECORD
+  Choose the save folder (it is remembered next time).
+  Enter Participant and Session.
+  Pick "Until I press Stop" or "Fixed length" and set the time.
+  Press Record. The status turns red.
+  Fixed length recordings stop on their own.
+  When it finishes, a box shows where the files were saved.
+
+EVENT MARKERS
+  While recording, type a label (optional) and press Add marker, or press Ctrl+M.
+  Markers appear as orange lines on the plots and are saved in the markers file.
+
+SMALL OR HIGH-ZOOM SCREENS
+  The window fits the screen and switches to a compact layout by itself.
+  If things still look cramped: Display > Interface size > Compact,
+  or click the arrow at the top left (Ctrl+B) to hide the left panel.
+  Record and Stop are always visible at the bottom left.
+
+IF SOMETHING GOES WRONG
+  Connection lost during a recording: Oscilla EEG reconnects by itself and
+  keeps recording. The gap is marked CONNECTION_LOST / RECONNECTED.
+  Cannot connect: turn the headband off and on, close the Muse app, press Scan.
+  Anything else: press "Show technical log" and send a screenshot to the lab manager.
+  Log files are in %LOCALAPPDATA%\Oscilla EEG\logs
+
+WHAT GETS SAVED (one folder per recording)
+  ..._EEG.csv        EEG in microvolts, 256 samples per second
+  ..._ACCGYRO.csv    head motion
+  ..._OPTICS.csv     optical (PPG) sensors
+  ..._BATTERY.csv    battery level
+  ..._markers.csv    your event markers
+  ..._session.json   participant, notes, device, settings
+  Column time_s is seconds since Record was pressed.
+  The display filter does not affect saved data; saved data is unfiltered.

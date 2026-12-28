@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="110" fill="url(#bg)"/>
+  <g transform="translate(-12 6)">
+    <!-- brainstem -->
+    <path d="M300 330 C300 380 306 410 318 432 L352 432 C346 410 346 372 350 338 Z" fill="#fff"/>
+    <!-- cerebellum -->
+    <ellipse cx="372" cy="342" rx="64" ry="40" fill="#fff"/>
+    <!-- cerebrum: overlapping lobes form one cloud-shaped silhouette -->
+    <g fill="#fff">
+      <circle cx="150" cy="238" r="66"/>
+      <circle cx="198" cy="168" r="72"/>
+      <circle cx="274" cy="140" r="74"/>
+      <circle cx="352" cy="158" r="70"/>
+      <circle cx="404" cy="226" r="66"/>
+      <circle cx="386" cy="292" r="52"/>
+      <circle cx="300" cy="300" r="66"/>
+      <circle cx="214" cy="300" r="62"/>
+      <circle cx="164" cy="286" r="50"/>
+      <ellipse cx="278" cy="226" rx="140" ry="86"/>
+    </g>
+    <!-- folds -->
+    <g fill="none" stroke="#2563eb" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+      <!-- lateral fissure -->
+      <path d="M176 292 C214 276 252 270 292 252 C316 242 330 244 344 258"/>
+      <!-- central sulcus -->
+      <path d="M284 96 C300 134 266 160 286 204 C296 226 286 240 290 252"/>
+      <!-- frontal gyri -->
+      <path d="M118 226 C146 214 158 232 188 214 C210 202 222 214 236 204"/>
+      <path d="M176 124 C194 142 190 160 214 164 C232 168 238 150 258 152"/>
+      <!-- parietal / occipital gyri -->
+      <path d="M326 118 C338 140 322 156 344 172 C362 184 376 170 392 180"/>
+      <path d="M338 214 C362 214 366 238 392 234 C410 232 418 248 432 244"/>
+      <!-- temporal gyri -->
+      <path d="M204 330 C230 320 244 336 270 326"/>
+      <path d="M318 322 C340 312 356 326 378 314"/>
+    </g>
+    <!-- cerebellum folds -->
+    <g fill="none" stroke="#2563eb" stroke-width="8" stroke-linecap="round">
+      <path d="M326 330 C350 322 388 322 414 330"/>
+      <path d="M322 346 C350 338 392 338 420 346"/>
+      <path d="M332 362 C356 356 390 356 410 362"/>
+    </g>
+  </g>
+</svg>

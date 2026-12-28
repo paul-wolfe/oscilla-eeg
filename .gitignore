@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+venv/
+*.egg-info/
+
+# Build output
+build/
+dist/
+release/
+*.zip
+
+# Recordings and participant data must never be committed
+*.csv
+*_session.json
+Oscilla EEG Recordings/
+recordings/
+data/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

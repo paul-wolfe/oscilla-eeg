@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use Oscilla EEG in your research, please cite it as below."
+title: "Oscilla EEG"
+abstract: "A point-and-click Windows application for live monitoring and CSV recording of Muse S Athena EEG, built on OpenMuse."
+type: software
+version: "1.0"
+date-released: "2026-12-22"
+license: GPL-3.0-only
+repository-code: "https://github.com/paul-wolfe/oscilla-eeg"
+authors:
+  - family-names: Wolfe
+    given-names: Paul
+keywords:
+  - EEG
+  - Muse
+  - neuroscience
+  - signal quality
+  - lab streaming layer
